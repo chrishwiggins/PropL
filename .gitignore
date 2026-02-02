@@ -1,0 +1,27 @@
+# Generated data
+data_*/
+out/
+fig/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# macOS
+__MACOSX/
+.DS_Store
+
+# Lean
+.lake/
+lake-packages/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
